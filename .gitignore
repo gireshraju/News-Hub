@@ -1,0 +1,18 @@
+# Python backend
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
